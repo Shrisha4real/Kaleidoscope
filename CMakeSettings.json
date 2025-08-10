@@ -1,0 +1,21 @@
+[
+  {
+    "name": "x64-Release",
+    "generator": "Visual Studio 17 2022",
+    "configurationType": "Release",
+    "architecture": "x64",
+    "inheritEnvironments": [ "msvc_x64_x64" ],
+    "cmakeCommandArgs": "",
+    "buildCommandArgs": "",
+    "variables": [
+      {
+        "name": "CMAKE_BUILD_TYPE",
+        "value": "Release"
+      },
+      {
+        "name": "LLVM_DIR",
+        "value": "C:/build/Release/lib/cmake/llvm"
+      }
+    ]
+  }
+]
